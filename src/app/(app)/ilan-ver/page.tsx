@@ -49,9 +49,9 @@ export default function IlanVerPage() {
     async function yukle() {
       const { data: { user } } = await supabase.auth.getUser();
       if (!user) {
-        router.push('/');
-        return;
-      }
+     setLoading(false);
+     return;
+   }
 
       const { data: profile } = await supabase
         .from('profiles')
