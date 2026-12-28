@@ -1,0 +1,21 @@
+{
+  "name": "DönüşAracı - Dönüş Aracı ve Yük Havuzu",
+  "short_name": "DönüşAracı",
+  "description": "Dönüşte boş kalma, yükte fazla ödeme.",
+  "start_url": "/radar",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
